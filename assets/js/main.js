@@ -1,5 +1,5 @@
 /* ==========================================================================
-   RHODIUM · METALLSTURM — Personal Construct № 01
+   METALLSTURM — Personal Homepage
    Vanilla JavaScript. No dependencies, no trackers, no cookies.
    ========================================================================== */
 (() => {
