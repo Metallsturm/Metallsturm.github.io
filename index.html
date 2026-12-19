@@ -6,8 +6,8 @@
   <title>Metallsturm — 个人主页</title>
   <meta name="description" content="Metallsturm 的个人主页：C++ 开源项目与 Web 实践。">
   <meta name="author" content="Metallsturm">
-  <meta name="theme-color" content="#17130f">
-  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#060c17">
+  <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://metallsturm.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
@@ -18,7 +18,7 @@
   <meta property="og:image" content="https://metallsturm.github.io/assets/img/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="METALLSTURM 构成主义风格个人主页封面">
+  <meta property="og:image:alt" content="METALLSTURM 个人主页：星海、橙色行星与卫星的复古未来主义海报">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="METALLSTURM — 个人主页">
   <meta name="twitter:description" content="Metallsturm 的个人主页：C++ 开源项目与 Web 实践。">
@@ -55,7 +55,7 @@
       </a>
 
       <nav class="primary-nav" id="primary-nav" aria-label="主导航">
-        <a class="nav-link" href="#manifesto" data-nav-link>
+        <a class="nav-link" href="#about" data-nav-link>
           <span class="nav-link__num">01</span>
           <span class="nav-link__cn">简介</span>
           <span class="nav-link__en">About</span>
@@ -79,7 +79,7 @@
       <div class="site-header__tools">
         <a class="header-github" href="https://github.com/Metallsturm" target="_blank" rel="noopener noreferrer">
           <span>GitHub</span>
-          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
         </a>
         <button class="menu-toggle" type="button" data-menu-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="打开菜单">
           <span class="menu-toggle__label" data-menu-label>菜单</span>
@@ -91,243 +91,299 @@
   </header>
 
   <main id="main">
-    <!-- ───────────────────────────── HERO ───────────────────────────── -->
+    <!-- ────────────────────────── HERO / ORBITAL RELAY ────────────────────────── -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero__grid" aria-hidden="true"></div>
-      <div class="hero__wedge" aria-hidden="true"></div>
-      <div class="hero__stripe" aria-hidden="true"></div>
-      <div class="hero__dots" aria-hidden="true"></div>
+      <div class="hero__nebula" aria-hidden="true"></div>
+      <div class="hero__stars" aria-hidden="true"></div>
+      <div class="hero__orbit hero__orbit--a" aria-hidden="true"></div>
+      <div class="hero__orbit hero__orbit--b" aria-hidden="true"></div>
+      <div class="hero__planet" aria-hidden="true"></div>
+
+      <div class="hero__probe" aria-hidden="true">
+        <svg class="probe" viewBox="0 0 820 780" focusable="false">
+          <defs>
+            <linearGradient id="probe-wing-l" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#37bcc4"/>
+              <stop offset=".48" stop-color="#1b95a8"/>
+              <stop offset="1" stop-color="#0d667e"/>
+            </linearGradient>
+            <linearGradient id="probe-wing-r" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2ba8b6"/>
+              <stop offset=".5" stop-color="#16869c"/>
+              <stop offset="1" stop-color="#0a5a72"/>
+            </linearGradient>
+            <linearGradient id="probe-table" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#fff3d2"/>
+              <stop offset=".34" stop-color="#ffdd9a"/>
+              <stop offset=".68" stop-color="#e99c66"/>
+              <stop offset="1" stop-color="#b44e46"/>
+            </linearGradient>
+            <linearGradient id="probe-dish" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffe199"/>
+              <stop offset=".55" stop-color="#ff9c5a"/>
+              <stop offset="1" stop-color="#df4e39"/>
+            </linearGradient>
+            <pattern id="probe-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+              <path d="M16 0H0V16" fill="none" stroke="#a8f2e8" stroke-opacity=".38" stroke-width="1.1"/>
+            </pattern>
+          </defs>
+
+          <g class="probe__craft" transform="rotate(17 410 390)">
+            <!-- whip antennas -->
+            <g fill="none" stroke="#f7e4bd" stroke-width="3" stroke-linecap="round">
+              <path d="M366 235 335 104"/>
+              <path d="M322 484 190 572"/>
+              <path d="M496 480 610 552"/>
+            </g>
+            <circle cx="335" cy="104" r="6.5" fill="#f7e4bd"/>
+            <circle cx="190" cy="572" r="4.2" fill="#f7e4bd"/>
+            <circle cx="610" cy="552" r="4.2" fill="#f7e4bd"/>
+
+            <!-- solar wings -->
+            <g class="probe__wing probe__wing--left">
+              <rect x="24" y="304" width="288" height="130" fill="url(#probe-wing-l)"/>
+              <rect x="24" y="304" width="288" height="130" fill="url(#probe-grid)"/>
+              <path d="M120 304v130M216 304v130" stroke="#083f55" stroke-width="5" opacity=".9"/>
+              <path d="M124 304v130M220 304v130" stroke="#9de7e4" stroke-width="1.2" opacity=".42"/>
+              <rect x="24" y="304" width="288" height="130" fill="none" stroke="#07384c" stroke-width="3.2"/>
+            </g>
+            <g class="probe__wing probe__wing--right">
+              <rect x="508" y="304" width="288" height="130" fill="url(#probe-wing-r)"/>
+              <rect x="508" y="304" width="288" height="130" fill="url(#probe-grid)"/>
+              <path d="M604 304v130M700 304v130" stroke="#083f55" stroke-width="5" opacity=".9"/>
+              <path d="M608 304v130M704 304v130" stroke="#9de7e4" stroke-width="1.2" opacity=".42"/>
+              <rect x="508" y="304" width="288" height="130" fill="none" stroke="#07384c" stroke-width="3.2"/>
+            </g>
+
+            <!-- gold hinges -->
+            <g fill="#e7b35f" stroke="#6f3325" stroke-width="2">
+              <rect x="286" y="346" width="44" height="46"/>
+              <rect x="490" y="346" width="44" height="46"/>
+            </g>
+            <path d="M292 386 325 352M496 386 529 352" stroke="#a65735" stroke-width="2" opacity=".85"/>
+
+            <!-- dish antenna -->
+            <path d="M486 252 522 190" stroke="#f7e4bd" stroke-width="6" stroke-linecap="round"/>
+            <ellipse cx="530" cy="170" rx="58" ry="50" transform="rotate(-22 530 170)" fill="url(#probe-dish)"/>
+            <ellipse cx="531" cy="173" rx="37" ry="31" transform="rotate(-22 531 173)" fill="#bd3d2d" opacity=".78"/>
+            <path d="M491 198 530 172" stroke="#f7e4bd" stroke-width="4.5" stroke-linecap="round"/>
+
+            <!-- faceted warm-metal bus -->
+            <g stroke-linejoin="round">
+              <polygon points="408,204 476,228 453,276 407,260" fill="#ffe9b5" stroke="#ffe9b5" stroke-width=".8"/>
+              <polygon points="476,228 526,292 486,318 453,276" fill="#fbd48b" stroke="#fbd48b" stroke-width=".8"/>
+              <polygon points="526,292 530,376 488,373 486,318" fill="#efb36b" stroke="#efb36b" stroke-width=".8"/>
+              <polygon points="530,376 492,450 463,422 488,373" fill="#da8b58" stroke="#da8b58" stroke-width=".8"/>
+              <polygon points="492,450 442,494 430,451 463,422" fill="#bb6048" stroke="#bb6048" stroke-width=".8"/>
+              <polygon points="442,494 388,506 394,459 430,451" fill="#914147" stroke="#914147" stroke-width=".8"/>
+              <polygon points="388,506 332,476 358,439 394,459" fill="#7d3643" stroke="#7d3643" stroke-width=".8"/>
+              <polygon points="332,476 288,422 328,404 358,439" fill="#964147" stroke="#964147" stroke-width=".8"/>
+              <polygon points="288,422 274,348 319,355 328,404" fill="#bd624b" stroke="#bd624b" stroke-width=".8"/>
+              <polygon points="274,348 292,276 331,307 319,355" fill="#dc935c" stroke="#dc935c" stroke-width=".8"/>
+              <polygon points="292,276 344,226 365,274 331,307" fill="#f4bf77" stroke="#f4bf77" stroke-width=".8"/>
+              <polygon points="344,226 408,204 408,260 365,274" fill="#ffe2a4" stroke="#ffe2a4" stroke-width=".8"/>
+              <polygon points="408,260 453,276 486,318 488,373 463,422 430,451 394,459 358,439 328,404 319,355 331,307 365,274" fill="url(#probe-table)" stroke="#ffe0a3" stroke-opacity=".55" stroke-width="1.5"/>
+            </g>
+            <circle cx="368" cy="348" r="19" fill="#071321" stroke="#efb96e" stroke-width="2.2"/>
+            <circle cx="362" cy="341" r="4.6" fill="#ffe6b1" opacity=".72"/>
+            <circle cx="408" cy="195" r="7" fill="#ffd46e" stroke="#9a4a2d" stroke-width="2"/>
+          </g>
+        </svg>
+      </div>
 
       <div class="hero__content">
-        <div class="hero__meta" data-hero-meta>
-          <p class="hero__meta-block"><i aria-hidden="true"></i>Personal Homepage</p>
-          <p class="hero__meta-right"><span>@Metallsturm</span><i aria-hidden="true">/</i><span>中国 · China</span></p>
-        </div>
-
-        <div class="hero__headline">
-          <div class="hero__art" aria-hidden="true">
-            <svg class="emblem" viewBox="0 0 720 720" focusable="false">
-              <defs>
-                <path id="emblem-ring-path" d="M 360,360 m -300,0 a 300,300 0 1,1 600,0 a 300,300 0 1,1 -600,0"/>
-                <pattern id="emblem-halftone" width="9" height="9" patternUnits="userSpaceOnUse">
-                  <circle cx="2" cy="2" r="1.35" fill="currentColor" opacity=".18"/>
-                </pattern>
-                <polygon id="hex-shape" points="0,-70 60.622,-35 60.622,35 0,70 -60.622,35 -60.622,-35"/>
-              </defs>
-
-              <!-- rotating inscription -->
-              <g class="emblem__spin">
-                <circle cx="360" cy="360" r="341" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".32"/>
-                <circle cx="360" cy="360" r="286" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".22"/>
-                <text class="emblem__text" fill="currentColor" font-size="21" letter-spacing="6">
-                  <textPath href="#emblem-ring-path" startOffset="0" textLength="1878" lengthAdjust="spacing">METALLSTURM ✦ PERSONAL HOMEPAGE ✦ CODE · PROJECTS ✦ GITHUB.COM/METALLSTURM ✦ </textPath>
-                </text>
-              </g>
-
-              <!-- radial ticks -->
-              <circle cx="360" cy="360" r="259" fill="none" stroke="var(--gold)" stroke-width="7" stroke-dasharray="1.5 20.1" opacity=".9"/>
-              <circle cx="360" cy="360" r="246" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".6"/>
-              <circle cx="360" cy="360" r="233" fill="#1d1712" stroke="currentColor" stroke-width="2"/>
-              <circle cx="360" cy="360" r="233" fill="url(#emblem-halftone)"/>
-
-              <!-- hexagonal lattice: an abstract echo of the GitHub avatar -->
-              <g class="emblem__lattice" transform="translate(360 360)">
-                <circle r="205" fill="none" stroke="var(--red)" stroke-width="2" stroke-dasharray="3 11" opacity=".9"/>
-                <use href="#hex-shape" transform="translate(121.244 0)" fill="#efb13f" stroke="#f3ead4" stroke-width="3.2"/>
-                <use href="#hex-shape" transform="translate(121.244 0) scale(.58)" fill="none" stroke="#17130f" stroke-width="4"/>
-
-                <use href="#hex-shape" transform="translate(60.622 105)" fill="none" stroke="#f3ead4" stroke-width="3.2"/>
-                <use href="#hex-shape" transform="translate(60.622 105) scale(.56)" fill="none" stroke="#efb13f" stroke-width="3"/>
-
-                <use href="#hex-shape" transform="translate(-60.622 105)" fill="none" stroke="#f3ead4" stroke-width="3.2"/>
-                <use href="#hex-shape" transform="translate(-60.622 105) scale(.56)" fill="#e8412c" fill-opacity=".9" stroke="#e8412c" stroke-width="3"/>
-
-                <use href="#hex-shape" transform="translate(-121.244 0)" fill="#1d1712" stroke="#f3ead4" stroke-width="3.2"/>
-                <use href="#hex-shape" transform="translate(-121.244 0) scale(.56)" fill="none" stroke="#e8412c" stroke-width="3.5"/>
-
-                <use href="#hex-shape" transform="translate(-60.622 -105)" fill="none" stroke="#f3ead4" stroke-width="3.2"/>
-                <use href="#hex-shape" transform="translate(-60.622 -105) scale(.56)" fill="#f3ead4" stroke="#f3ead4" stroke-width="3"/>
-
-                <use href="#hex-shape" transform="translate(60.622 -105)" fill="none" stroke="#f3ead4" stroke-width="3.2"/>
-                <use href="#hex-shape" transform="translate(60.622 -105) scale(.56)" fill="none" stroke="#f3ead4" stroke-width="3"/>
-
-                <use href="#hex-shape" fill="#e8412c" stroke="#f3ead4" stroke-width="3.4"/>
-                <use href="#hex-shape" transform="scale(.54)" fill="#17130f" stroke="#efb13f" stroke-width="3.8"/>
-              </g>
-
-              <!-- registration marks -->
-              <g stroke="currentColor" stroke-width="1.5" opacity=".55">
-                <path d="M360 10v24M360 686v24M10 360h24M686 360h24"/>
-                <circle cx="360" cy="360" r="356" fill="none" stroke-dasharray="2 30"/>
-              </g>
-              <g fill="var(--gold)">
-                <rect x="349" y="8" width="22" height="7"/>
-                <rect x="349" y="705" width="22" height="7"/>
-              </g>
-            </svg>
-          </div>
-
-          <p class="hero__kicker"><span>Hello, world</span> — 这是我的个人主页</p>
-          <h1 class="hero__title" id="hero-title" aria-label="Metallsturm">
-            <span class="hero__title-text" aria-hidden="true">Metallsturm</span>
-          </h1>
-        </div>
-
-        <div class="hero__bottom">
-          <div class="hero__lede">
-            <p class="hero__alias"><span>C++</span> / Web / Open Source</p>
-            <p class="hero__tagline">写 C++，也做 Web。<br>这里记录我的<span>开源项目与实验。</span></p>
-            <div class="hero__actions">
-              <a class="btn btn--gold" href="#work">
-                <span>查看项目</span>
-                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v13M4.5 10.5 10 16l5.5-5.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-              </a>
-              <a class="btn btn--ghost" href="#connect">
-                <span>联系我</span>
-                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M7 4h9v9" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-              </a>
-            </div>
-          </div>
-          <div class="hero__scroll" aria-hidden="true">
-            <span class="hero__scroll-zh">向下滚动</span>
-            <span class="hero__scroll-line"><i></i></span>
-            <span>Scroll down</span>
-          </div>
+        <p class="hero__eyebrow"><span>个人主页</span><i aria-hidden="true"></i><small>Personal Homepage</small></p>
+        <h1 class="hero__title" id="hero-title" aria-label="Metallsturm"><span>Metallsturm</span></h1>
+        <p class="hero__tagline">写 C++，也做 Web。<span>这里记录我的开源项目与实验。</span></p>
+        <div class="hero__actions">
+          <a class="btn btn--gold" href="#work">
+            <span>查看项目</span>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v13M4.5 10.5 10 16l5.5-5.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#connect">
+            <span>联系我</span>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M7 4h9v9" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          </a>
         </div>
       </div>
 
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker__track">
-          <div class="ticker__group">
-            <span>C++</span><i>✦</i>
-            <span class="ticker__en">Web · HTML · CSS · JavaScript</span><i>✦</i>
-            <span>开源项目</span><i>✦</i>
-            <span class="ticker__outline">METALLSTURM</span><i>✦</i>
-            <span class="ticker__en">GitHub / Open Source</span><i>✦</i>
-            <span>中国 · China</span><i>✦</i>
-          </div>
-          <div class="ticker__group">
-            <span>C++</span><i>✦</i>
-            <span class="ticker__en">Web · HTML · CSS · JavaScript</span><i>✦</i>
-            <span>开源项目</span><i>✦</i>
-            <span class="ticker__outline">METALLSTURM</span><i>✦</i>
-            <span class="ticker__en">GitHub / Open Source</span><i>✦</i>
-            <span>中国 · China</span><i>✦</i>
-          </div>
-        </div>
-      </div>
+      <a class="hero__scroll" href="#about" aria-label="Scroll · 向下滚动到简介">
+        <span>Scroll</span><i aria-hidden="true"></i>
+      </a>
     </section>
 
-    <!-- ────────────────────────────── ABOUT ────────────────────────────── -->
-    <section class="manifesto" id="manifesto" aria-labelledby="manifesto-title">
-      <div class="container">
-        <header class="section-head manifesto__head" data-reveal>
-          <span class="section-head__index">01</span>
-          <span class="section-head__titles"><strong>简介</strong><small>About</small></span>
-          <span class="section-head__rule" aria-hidden="true"></span>
-          <span class="section-head__meta">基本信息 <small>Quick facts</small></span>
+    <!-- ────────────────────────── 01 ABOUT / GOLDEN DOME ────────────────────────── -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about__stars" aria-hidden="true"></div>
+      <div class="about__planet" aria-hidden="true"></div>
+      <div class="about__dust" aria-hidden="true"></div>
+      <svg class="about__orbits" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g fill="none" stroke="#a97625" stroke-linecap="round">
+          <ellipse cx="470" cy="252" rx="810" ry="330" transform="rotate(-22 470 252)" stroke-width="2.2" opacity=".8"/>
+          <ellipse cx="446" cy="216" rx="970" ry="370" transform="rotate(19 446 216)" stroke-width="1.7" opacity=".62"/>
+          <path d="M-80 516C260 376 600 60 1040-30" stroke-width="1.5" opacity=".52"/>
+        </g>
+      </svg>
+      <svg class="about__sat" viewBox="0 0 480 260" aria-hidden="true">
+        <defs>
+          <linearGradient id="about-panel" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#36b3bc"/>
+            <stop offset=".5" stop-color="#1b91a3"/>
+            <stop offset="1" stop-color="#0c687f"/>
+          </linearGradient>
+          <pattern id="about-grid" width="14" height="14" patternUnits="userSpaceOnUse">
+            <path d="M14 0H0V14" fill="none" stroke="#a0ece5" stroke-opacity=".36" stroke-width="1"/>
+          </pattern>
+        </defs>
+        <g transform="rotate(-19 240 130)">
+          <rect x="10" y="89" width="174" height="78" fill="url(#about-panel)"/>
+          <rect x="10" y="89" width="174" height="78" fill="url(#about-grid)"/>
+          <path d="M68 89v78M126 89v78" stroke="#0a5066" stroke-width="4" opacity=".86"/>
+          <rect x="10" y="89" width="174" height="78" fill="none" stroke="#083f54" stroke-width="3"/>
+          <rect x="296" y="89" width="174" height="78" fill="url(#about-panel)"/>
+          <rect x="296" y="89" width="174" height="78" fill="url(#about-grid)"/>
+          <path d="M354 89v78M412 89v78" stroke="#0a5066" stroke-width="4" opacity=".86"/>
+          <rect x="296" y="89" width="174" height="78" fill="none" stroke="#083f54" stroke-width="3"/>
+          <rect x="176" y="112" width="32" height="32" fill="#eabb63" stroke="#8b5b23" stroke-width="2"/>
+          <rect x="272" y="112" width="32" height="32" fill="#eabb63" stroke="#8b5b23" stroke-width="2"/>
+          <path d="M224 88 190 52M256 88 284 44" fill="none" stroke="#eabb63" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="190" cy="52" r="3.6" fill="#1b8fa1"/>
+          <circle cx="284" cy="44" r="3.6" fill="#1b8fa1"/>
+          <path d="M258 104 290 76" stroke="#eabb63" stroke-width="5" stroke-linecap="round"/>
+          <ellipse cx="307" cy="68" rx="28" ry="23" fill="#2bb4c0" stroke="#0c5b70" stroke-width="3" transform="rotate(-25 307 68)"/>
+          <polygon points="240,84 278,107 278,160 240,186 202,160 202,107" fill="#1a9dae"/>
+          <polygon points="240,84 278,107 240,133 202,107" fill="#57c9cc"/>
+          <polygon points="240,133 278,107 278,160 240,186" fill="#0d748b"/>
+          <polygon points="240,133 202,107 202,160 240,186" fill="#14899d"/>
+          <polygon points="240,84 278,107 278,160 240,186 202,160 202,107" fill="none" stroke="#0a5066" stroke-width="2.5"/>
+          <circle cx="240" cy="139" r="11" fill="#092531"/>
+          <circle cx="236" cy="135" r="3" fill="#a5ebe5" opacity=".8"/>
+        </g>
+      </svg>
+
+      <div class="container about__inner">
+        <header class="mission-tag mission-tag--ink" data-reveal>
+          <span class="mission-tag__num">01</span>
+          <span class="mission-tag__cn">简介</span>
+          <span class="mission-tag__en">About</span>
+          <i aria-hidden="true"></i>
+          <small>Basic Profile</small>
         </header>
 
-        <div class="manifesto__grid">
-          <div class="manifesto__left">
-            <h2 class="manifesto__title" id="manifesto-title" data-reveal>
-              <span class="manifesto__line">关于<span class="manifesto__storm">我</span>。</span>
-            </h2>
-            <div class="manifesto__aside" data-reveal>
-              <svg viewBox="0 0 110 40" aria-hidden="true"><path d="M2 20h88M78 4l30 16-30 16" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-              <span>C++ · Web<br>Open Source</span>
-            </div>
+        <div class="about__grid">
+          <div class="about__heading" data-reveal>
+            <h2 id="about-title"><span class="about__cn">关于我。</span><span class="about__en">About Me</span></h2>
+            <p class="about__meta"><span>C++</span><i aria-hidden="true">✦</i><span>Web</span><i aria-hidden="true">✦</i><span>Open Source</span></p>
           </div>
-
-          <div class="manifesto__right" data-reveal>
-            <p class="manifesto__lead">你好，我是 <strong>Metallsturm</strong>。平时主要写 C++，也会做一些 Web 相关的小项目。</p>
-            <p>这个主页用来展示我的公开项目：一个 C++ 工具库，以及本站的源码。</p>
-            <div class="manifesto__sign">
-              <span class="manifesto__sign-line" aria-hidden="true"></span>
-              <span>GitHub / @Metallsturm</span>
-              <small>github.com/Metallsturm</small>
-            </div>
+          <div class="about__copy" data-reveal style="--reveal-delay: 120ms">
+            <p class="about__lead">你好，我是 <strong>Metallsturm</strong>。平时主要写 C++，也会做一些 Web 相关的小项目。</p>
+            <p class="about__text">这里是我的公开项目：C++ 工具库与本站源码。</p>
+            <p class="about__link"><span aria-hidden="true">→</span> github.com/Metallsturm</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ───────────────────────────── WORKS ───────────────────────────── -->
+    <!-- ────────────────────────── 02 PROJECTS / DEEP SPACE ────────────────────────── -->
     <section class="work" id="work" aria-labelledby="work-title">
-      <div class="work__ghost" aria-hidden="true">WORKS</div>
+      <div class="work__glow" aria-hidden="true"></div>
+      <div class="work__stars" aria-hidden="true"></div>
+      <div class="work__ring" aria-hidden="true"></div>
       <div class="container">
-        <header class="section-head work__head" data-reveal>
-          <span class="section-head__index">02</span>
-          <span class="section-head__titles"><strong>项目</strong><small>Projects</small></span>
-          <span class="section-head__rule" aria-hidden="true"></span>
-          <span class="section-head__meta">公开仓库 <small>Public repositories</small></span>
+        <header class="mission-tag mission-tag--light" data-reveal>
+          <span class="mission-tag__num">02</span>
+          <span class="mission-tag__cn">项目</span>
+          <span class="mission-tag__en">Projects</span>
+          <i aria-hidden="true"></i>
+          <small>Public Repositories</small>
         </header>
 
         <div class="work__intro">
-          <h2 id="work-title" data-reveal>我的一些<br><span>公开项目。</span></h2>
-          <div class="work__intro-side" data-reveal>
-            <span class="work__count">01 — 02</span>
+          <h2 id="work-title" data-reveal><span class="work__cn">我的一些<br>公开项目。</span><span class="work__en">Open Source<br>Projects</span></h2>
+          <div class="work__intro-side" data-reveal style="--reveal-delay: 120ms">
+            <span class="work__count"><b>01</b> — <b>02</b></span>
             <p>目前公开了两个项目：一个 C++ 工具库，以及这个主页的源码。</p>
           </div>
         </div>
 
         <div class="projects">
-          <article class="project project--red" data-reveal>
-            <div class="project__visual">
-              <div class="project__bar"><span>File / 01</span><span>Public repository</span></div>
-              <div class="project__art" aria-hidden="true">
-                <span class="project__big">C++</span>
-                <svg class="project__ornament" viewBox="0 0 160 160">
-                  <circle cx="80" cy="80" r="68" fill="none" stroke="currentColor" stroke-width="2"/>
-                  <circle cx="80" cy="80" r="52" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 7"/>
-                  <path d="M80 4v152M4 80h152" stroke="currentColor" stroke-width="1.5"/>
-                  <polygon points="80,30 123.3,55 123.3,105 80,130 36.7,105 36.7,55" fill="none" stroke="currentColor" stroke-width="5"/>
-                </svg>
+          <!-- Project 01 : Cpp-Useful-Function -->
+          <article class="project project--sorter" data-reveal>
+            <div class="poster poster--sorter" aria-hidden="true">
+              <div class="poster__space"></div>
+              <div class="poster__sun"></div>
+              <div class="poster__meridian"></div>
+              <span class="poster__tag">File / 01</span>
+              <div class="sorter">
+                <span class="sorter__boom sorter__boom--a"></span>
+                <span class="sorter__boom sorter__boom--b"></span>
+                <span class="sorter__boom sorter__boom--c"></span>
+                <div class="sorter__orb">
+                  <span class="sorter__band sorter__band--one"></span>
+                  <span class="sorter__band sorter__band--two"></span>
+                  <span class="sorter__band sorter__band--three"></span>
+                  <span class="sorter__eye"></span>
+                </div>
+                <span class="sorter__dot"></span>
               </div>
-              <div class="project__code" aria-hidden="true">
-                <span class="project__code-file">sort.h</span>
-                <span>bubbleSort()</span><span>radixSort()</span><span>mergeSort()</span>
-              </div>
+              <span class="poster__label">SORT.H / C++</span>
             </div>
             <div class="project__body">
               <p class="project__eyebrow"><span>C++ 工具库</span><i aria-hidden="true"></i><span>2025</span><span class="project__badge">Public</span></p>
               <h3 class="project__title">Cpp-Useful-Function</h3>
               <p class="project__desc">一个 C++ 实用函数仓库，采用 GPL-3.0 许可。当前包含 <code>sort.h</code>，实现了冒泡排序、基数排序和归并排序。</p>
-              <ul class="project__tags" aria-label="项目标签">
-                <li>C++</li><li>sort.h</li><li>GPL-3.0</li>
-              </ul>
+              <ul class="project__tags" aria-label="项目标签"><li>C++</li><li>sort.h</li><li>GPL-3.0</li></ul>
               <a class="project__link" href="https://github.com/Metallsturm/Cpp-Useful-Function" target="_blank" rel="noopener noreferrer">
                 <span>查看 GitHub 仓库</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="2"/></svg>
               </a>
             </div>
           </article>
 
-          <article class="project project--gold" data-reveal style="--reveal-delay: 150ms">
-            <div class="project__visual">
-              <div class="project__bar"><span>File / 02</span><span>This site</span></div>
-              <div class="project__art" aria-hidden="true">
-                <span class="project__big project__big--site">M.</span>
-                <svg class="project__ornament" viewBox="0 0 160 160">
-                  <rect x="28" y="28" width="104" height="104" fill="none" stroke="currentColor" stroke-width="3" transform="rotate(12 80 80)"/>
-                  <circle cx="80" cy="80" r="36" fill="var(--red)" stroke="currentColor" stroke-width="3"/>
-                  <path d="M15 137 137 15" stroke="currentColor" stroke-width="3"/>
-                </svg>
-              </div>
-              <div class="project__code project__code--site" aria-hidden="true">
-                <span>HTML</span><i>×</i><span>CSS</span><i>×</i><span>JavaScript</span><b>No frameworks</b>
-              </div>
+          <!-- Project 02 : Metallsturm.github.io -->
+          <article class="project project--terminal" data-reveal style="--reveal-delay: 140ms">
+            <div class="poster poster--terminal" aria-hidden="true">
+              <span class="poster__tag">File / 02</span>
+              <svg class="poster__routes" viewBox="0 0 760 360" preserveAspectRatio="xMidYMid slice">
+                <g fill="none" stroke="#bb8c2b" stroke-width="2.1" opacity=".75">
+                  <path d="M-60 278C140 170 340 132 830 26"/>
+                  <path d="M-40 76C190 160 412 214 800 332"/>
+                  <path d="M90 390C240 230 504 120 710-40"/>
+                  <path d="M178-30C330 106 520 220 660 392"/>
+                </g>
+              </svg>
+              <svg class="poster__terminal" viewBox="0 0 360 250">
+                <g transform="rotate(-10 180 125)">
+                  <rect x="52" y="52" width="272" height="170" rx="6" fill="#0a485b"/>
+                  <rect x="42" y="41" width="272" height="170" rx="6" fill="#197f94"/>
+                  <rect x="42" y="41" width="272" height="170" rx="6" fill="none" stroke="#083b4e" stroke-width="3.5"/>
+                  <path d="M43 73h270" stroke="#083b4e" stroke-width="2.6"/>
+                  <circle cx="62" cy="57" r="4.7" fill="#f4c76d"/><circle cx="79" cy="57" r="4.7" fill="#ee7b5b"/><circle cx="96" cy="57" r="4.7" fill="#9ee7dd"/>
+                  <rect x="59" y="89" width="238" height="103" rx="4" fill="#062b3b"/>
+                  <rect x="59" y="89" width="238" height="103" rx="4" fill="none" stroke="#0c5065" stroke-width="1.6"/>
+                  <g>
+                    <rect x="76" y="107" width="57" height="7" rx="3.5" fill="#f4c76d"/>
+                    <rect x="143" y="107" width="96" height="7" rx="3.5" fill="#35b8c4"/>
+                    <rect x="90" y="125" width="43" height="7" rx="3.5" fill="#ef8160"/>
+                    <rect x="143" y="125" width="113" height="7" rx="3.5" fill="#f8ecd2" opacity=".82"/>
+                    <rect x="90" y="143" width="79" height="7" rx="3.5" fill="#35b8c4"/>
+                    <rect x="179" y="143" width="52" height="7" rx="3.5" fill="#f4c76d"/>
+                    <rect x="76" y="161" width="108" height="7" rx="3.5" fill="#f8ecd2" opacity=".55"/>
+                    <rect x="194" y="161" width="56" height="7" rx="3.5" fill="#ef8160"/>
+                    <rect x="76" y="177" width="9" height="9" rx="1" fill="#f4c76d"/>
+                  </g>
+                </g>
+              </svg>
+              <span class="poster__label">HTML × CSS × JAVASCRIPT</span>
             </div>
             <div class="project__body">
               <p class="project__eyebrow"><span>本站源码</span><i aria-hidden="true"></i><span>2026</span><span class="project__badge">Live</span></p>
               <h3 class="project__title">Metallsturm.github.io</h3>
               <p class="project__desc">这是本站的源代码仓库。页面使用原生 HTML、CSS 和 JavaScript 编写，没有使用框架或模板。</p>
-              <ul class="project__tags" aria-label="项目标签">
-                <li>HTML5</li><li>CSS3</li><li>Vanilla JS</li>
-              </ul>
+              <ul class="project__tags" aria-label="项目标签"><li>HTML5</li><li>CSS3</li><li>Vanilla JS</li></ul>
               <a class="project__link" href="https://github.com/Metallsturm/Metallsturm.github.io" target="_blank" rel="noopener noreferrer">
                 <span>查看本站源码</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="2"/></svg>
               </a>
             </div>
           </article>
@@ -349,55 +405,37 @@
       </div>
     </section>
 
-    <!-- ──────────────────────────── CONNECT ──────────────────────────── -->
-    <section class="connect" id="connect" aria-labelledby="connect-title">
-      <div class="connect__beam" aria-hidden="true"></div>
-      <div class="connect__disc" aria-hidden="true"></div>
-      <div class="container">
-        <header class="section-head connect__head" data-reveal>
-          <span class="section-head__index">03</span>
-          <span class="section-head__titles"><strong>联系</strong><small>Contact</small></span>
-          <span class="section-head__rule" aria-hidden="true"></span>
-          <span class="section-head__meta">GitHub <small>@Metallsturm</small></span>
+    <!-- ────────────────────────── 03 CONTACT / SIGNAL ────────────────────────── -->
+    <section class="contact" id="connect" aria-labelledby="contact-title">
+      <div class="contact__stars" aria-hidden="true"></div>
+      <div class="contact__rays" aria-hidden="true"></div>
+      <div class="contact__outer-ring" aria-hidden="true"></div>
+      <div class="contact__halo" aria-hidden="true"></div>
+      <div class="contact__avatar" aria-hidden="true"><img src="assets/img/avatar.jpg" width="110" height="110" alt=""></div>
+
+      <div class="container contact__inner">
+        <header class="mission-tag mission-tag--center" data-reveal>
+          <span class="mission-tag__num">03</span>
+          <span class="mission-tag__cn">联系</span>
+          <span class="mission-tag__en">Contact</span>
+          <i aria-hidden="true"></i>
+          <small>Open Channel</small>
         </header>
 
-        <div class="connect__grid">
-          <div class="connect__copy" data-reveal>
-            <p class="connect__kicker">项目更新与交流，都在 GitHub。</p>
-            <h2 id="connect-title">在 GitHub<br><span class="connect__mark">找到我。</span></h2>
-            <p class="connect__en">@Metallsturm<span>.</span></p>
-            <svg class="connect__arrow" viewBox="0 0 220 110" aria-hidden="true">
-              <path d="M8 22c42-20 85 4 88 44 1 17-16 26-26 14-9-11 2-24 20-23 30 2 55 25 74 37M142 78l24 17-6-29" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
+        <div class="contact__copy" data-reveal>
+          <h2 id="contact-title"><span class="contact__cn">联系我</span><span class="contact__en">Get In Touch</span></h2>
+          <p class="contact__lead">项目更新与交流，都在 GitHub。欢迎访问或提 Issue。</p>
+          <div class="contact__actions">
+            <a class="btn btn--gold" href="https://github.com/Metallsturm" target="_blank" rel="noopener noreferrer">
+              <span>前往 GitHub</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M7 4h9v9" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            </a>
+            <button class="btn btn--outline" type="button" data-copy-handle data-handle="Metallsturm">
+              <span data-copy-label>复制用户名</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M13 7V3H3v10h4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </button>
           </div>
-
-          <div class="connect__card-wrap" data-reveal style="--reveal-delay: 150ms">
-            <article class="connect-card">
-              <div class="connect-card__top"><span>GitHub / Profile</span><span class="connect-card__status"><i aria-hidden="true"></i>公开主页</span></div>
-              <div class="connect-card__identity">
-                <div class="connect-card__avatar"><img src="assets/img/avatar.jpg" width="110" height="110" alt="Metallsturm 的 GitHub 头像：白底上的六边形环线稿"></div>
-                <div>
-                  <p class="connect-card__name">Metallsturm</p>
-                  <p class="connect-card__handle">@Metallsturm</p>
-                </div>
-              </div>
-              <p class="connect-card__text">我的公开代码和项目都在 GitHub，欢迎访问或提 Issue。</p>
-              <div class="connect-card__actions">
-                <a class="btn btn--gold" href="https://github.com/Metallsturm" target="_blank" rel="noopener noreferrer">
-                  <span>前往 GitHub</span>
-                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M7 4h9v9" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-                </a>
-                <button class="btn btn--outline" type="button" data-copy-handle data-handle="Metallsturm">
-                  <span data-copy-label>复制用户名</span>
-                  <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 7V3H3v10h4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
-                </button>
-              </div>
-              <div class="connect-card__foot">
-                <span>github.com/Metallsturm</span>
-                <span class="connect-card__live" role="status" aria-live="polite" data-copy-status></span>
-              </div>
-            </article>
-          </div>
+          <p class="contact__foot"><span>github.com/Metallsturm</span><span class="contact__status" role="status" aria-live="polite" data-copy-status></span></p>
         </div>
       </div>
     </section>
@@ -418,13 +456,10 @@
           <span>中国 · UTC+8</span>
         </div>
       </div>
-
-      <div class="footer__word" aria-hidden="true">METALLSTURM</div>
-
       <div class="footer__bottom">
         <span>© <span data-year>2026</span> Metallsturm · All rights reserved</span>
-        <span class="footer__mid">构成主义风格个人主页 · Constructivist design</span>
-        <a class="footer__back" href="#top">回到顶部 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V4M4.5 9.5 10 4l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <span class="footer__mid">复古未来主义 · 星海与轨道</span>
+        <a class="footer__back" href="#top">回到顶部 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V4M4.5 9.5 10 4l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
       </div>
     </div>
   </footer>
