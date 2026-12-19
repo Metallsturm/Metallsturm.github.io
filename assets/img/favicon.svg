@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#17130f"/>
+  <path d="M0 0h64v46L46 64H0z" fill="#e8412c"/>
+  <path d="M0 0h9L0 9zM64 0h-9l9 9z" fill="#efb13f"/>
+  <text x="32" y="46" text-anchor="middle" font-family="Impact, 'Arial Narrow', 'Arial Black', sans-serif" font-weight="900" font-size="46" fill="#17130f">R</text>
+  <rect x="54" y="54" width="5" height="5" fill="#efb13f"/>
+</svg>

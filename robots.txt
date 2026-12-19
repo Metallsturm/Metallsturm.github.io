@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://metallsturm.github.io/sitemap.xml
